@@ -1,6 +1,6 @@
 cask "spacetile" do
-  version "1.3.0"
-  sha256 "06ea0b84513379b9585a796f51ca3ff13fa3db210e502804bcf1fbdb4599792a"
+  version "1.4.0"
+  sha256 "4e8771394a650ebf4965c3f57e6f83ac284bb511d9dce54269c0fb34995d3e01"
 
   url "https://updates.spacetile.app/Spacetile-#{version}.dmg"
   name "Spacetile"
